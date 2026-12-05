@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ride. Usability Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="survey-container">
+    <h1>Ride.</h1>
+    <h2>Usability Survey</h2>
+
+    <p>
+        Wilmington University | CSC400 | Group 3
+    </p>
+
+    <p>
+        Help us improve our proposed ride-sharing application.
+        Please answer the following questions.
+    </p>
+
+    <form id="surveyForm">
+
+        <label>1. Which role best describes you?</label>
+        <select name="role" required>
+            <option value="">Select an answer</option>
+            <option>Passenger</option>
+            <option>Driver</option>
+            <option>Both</option>
+            <option>Neither</option>
+        </select>
+
+        <label>2. The passenger interface is easy to understand.</label>
+        <select name="interface" required>
+            <option value="">Select a rating</option>
+            <option value="1">1 - Strongly Disagree</option>
+            <option value="2">2 - Disagree</option>
+            <option value="3">3 - Neutral</option>
+            <option value="4">4 - Agree</option>
+            <option value="5">5 - Strongly Agree</option>
+        </select>
+
+        <label>3. The upfront fare is clear and understandable.</label>
+        <select name="fare" required>
+            <option value="">Select a rating</option>
+            <option value="1">1 - Strongly Disagree</option>
+            <option value="2">2 - Disagree</option>
+            <option value="3">3 - Neutral</option>
+            <option value="4">4 - Agree</option>
+            <option value="5">5 - Strongly Agree</option>
+        </select>
+
+        <label>4. What improvements would you suggest?</label>
+        <textarea name="feedback"
+            placeholder="Enter your comments..."
+            rows="4"></textarea>
+
+        <button type="submit">Submit Survey</button>
+
+    </form>
+
+    <p id="message"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
